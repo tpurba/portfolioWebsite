@@ -27,3 +27,21 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+.triangle {
+  cursor: pointer;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 700ms ease, opacity 550ms ease;
+}
+
+.triangle.gone {
+  opacity: 0;
+  pointer-events: none;
+}
+.triangle-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 10;
+}

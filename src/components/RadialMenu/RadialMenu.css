@@ -1,0 +1,31 @@
+.radial-menu-container {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.radial-wheel {
+  display: block;
+  width: min(33.333vw, 33.333vh);
+  height: auto;
+  pointer-events: auto;
+}
+
+.radial-wheel > g {
+  cursor: pointer;
+  transform-box: view-box;
+  transform-origin: center;
+  transition: transform 160ms ease;
+}
+
+.radial-wheel > g:hover,
+.radial-wheel > g:focus-visible {
+  transform: scale(1.08);
+}
+
+.radial-wheel text {
+  fill: currentColor;
+}
